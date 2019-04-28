@@ -4,6 +4,7 @@
 2. Using Property List File(plist) and few extension.
 
 ### Recommend using Property List file.
+Easy to maintain, And can avoid build error in Strings File (missing a colon, etc..)
 
 
 ***
@@ -42,7 +43,7 @@ extension String {
 }
 
 ```
-2. Use enum in **Extension** File for your string to avoid any mistake of insertion 
+2. Use enum in for your string to avoid any insertion mistake
 ```
 enum localize{
     static let Accept  = "Accept".localized
@@ -52,12 +53,13 @@ enum localize{
 
 3. Create Localizable.plist File  and click the localize button in the File Inspector Tab
 <img width="728" alt="Screenshot 2019-04-29 at 1 08 28 AM" src="https://user-images.githubusercontent.com/12995269/56867749-a667ea00-6a1b-11e9-8ed2-417d08d70e35.png">
+<img width="1129" alt="Screenshot 2019-04-29 at 1 13 02 AM" src="https://user-images.githubusercontent.com/12995269/56867838-fabf9980-6a1c-11e9-8d88-e95a3e1c043f.png">
 
 4. Add your string value in the plist file in the Base, you can view the plist as source code and copy it to another language instead of retyping all the string.
-
-
+<img width="862" alt="Screenshot 2019-04-29 at 1 14 35 AM" src="https://user-images.githubusercontent.com/12995269/56867840-00b57a80-6a1d-11e9-9644-9fc0504344a5.png">
+<img width="1096" alt="Screenshot 2019-04-29 at 1 19 53 AM" src="https://user-images.githubusercontent.com/12995269/56867841-027f3e00-6a1d-11e9-8082-67acbc359b61.png">
 
 ### Usage
 
-` label.text = localize.Accept // Accept`
+` label.text = localize.Accept // Accept接受　 `
    
