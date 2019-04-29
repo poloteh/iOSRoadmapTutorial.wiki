@@ -59,6 +59,23 @@ enum localize{
 <img width="862" alt="Screenshot 2019-04-29 at 1 14 35 AM" src="https://user-images.githubusercontent.com/12995269/56867840-00b57a80-6a1d-11e9-9644-9fc0504344a5.png">
 <img width="1096" alt="Screenshot 2019-04-29 at 1 19 53 AM" src="https://user-images.githubusercontent.com/12995269/56867841-027f3e00-6a1d-11e9-8082-67acbc359b61.png">
 
+
+### Storyboard
+For Storyboard, drag an outlet to code for easy assign the text and maintain.
+Additional code to subclass UILabel, create a class UILocalizedLabel. In storyboard change the custom class to
+UILocalizedLabel.
+```
+import Foundation
+import UIKit
+
+final class UILocalizedLabel: UILabel {
+    override func awakeFromNib() {
+        super.awakeFromNib()
+        text = text?.localized
+    }
+}
+```
+
 ### Usage
 
 ` label.text = localize.Accept // Accept接受　 `
