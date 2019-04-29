@@ -83,6 +83,7 @@ final class UILocalizedLabel: UILabel {
 
 
 # Reference
-[Property List](https://www.dcordero.me/posts/a_different_way_to_deal_with_localized_strings_in_swift.html)
+[Property List](https://www.dcordero.me/posts/a_different_way_to_deal_with_localized_strings_in_swift.html) 
+
 [String Extension ](https://medium.com/@marcosantadev/app-localization-tips-with-swift-4e9b2d9672c9)
    
