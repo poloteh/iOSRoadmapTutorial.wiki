@@ -75,6 +75,7 @@ final class UILocalizedLabel: UILabel {
     }
 }
 ```
+<img width="254" alt="Screenshot 2019-04-29 at 11 15 02 AM" src="https://user-images.githubusercontent.com/12995269/56874946-13a56a80-6a70-11e9-8b44-1a8c6bb6c202.png">
 
 ### Usage
 
