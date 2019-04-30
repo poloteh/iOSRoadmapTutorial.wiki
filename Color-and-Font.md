@@ -21,6 +21,8 @@ enum Fonts {
 ### Color
 For every project please a custom color palette in your Xcode and export the .clr file and upload to your code repository.
 
+Find your newly added color palette in ~/Library/Colors
+
 To add a new palette in Xcode, open storyboard and tap any color setting, a colors tab will pop up,  tap the setting button in the color palette(third tab) to add a new color palette.
 
 ![Screenshot 2019-04-30 at 6 03 27 PM](https://user-images.githubusercontent.com/12995269/56955409-e17d3100-6b73-11e9-822b-84e7f1c2c9f6.png)
