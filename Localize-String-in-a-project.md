@@ -81,7 +81,8 @@ final class UILocalizedLabel: UILabel {
 
 ` label.text = localize.Accept // Accept接受　 `
 
-
+### Example
+[Example Project](https://github.com/poloteh/TestNSLocalizeString)
 # Reference
 [Property List](https://www.dcordero.me/posts/a_different_way_to_deal_with_localized_strings_in_swift.html) 
 
