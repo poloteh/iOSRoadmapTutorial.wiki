@@ -40,4 +40,6 @@ enum Colors {
 }
 
 ````
+## Example
 
+[Example Project](https://github.com/poloteh/colorAndFont)
