@@ -2,6 +2,7 @@
 Please refer to this [Font Link](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app) to add a custom font in your project.
 
 The font should appear in the selection, if not please restart your Xcode
+
 ![Screenshot 2019-04-30 at 6 02 50 PM](https://user-images.githubusercontent.com/12995269/56955397-da562300-6b73-11e9-9ddb-bb1e241b90e1.png)
 
 
@@ -24,10 +25,12 @@ To add a new palette in Xcode, open storyboard and tap any color setting, a colo
 
 ![Screenshot 2019-04-30 at 6 03 27 PM](https://user-images.githubusercontent.com/12995269/56955409-e17d3100-6b73-11e9-822b-84e7f1c2c9f6.png)
 
-Use the HEX as the naming of the color.
+Click add or minus button to add or delete a color. **Use the HEX as the naming of the color.**
 
+![Screenshot 2019-04-30 at 6 19 27 PM](https://user-images.githubusercontent.com/12995269/56955733-c828b480-6b74-11e9-84bf-8fa18435e5a0.png)
 
-****Create enum in your constant file for each color. 
+**Create enum in your constant file for each color.**
+
 The naming should same as in color palette to avoid confusion
 ````
 enum Colors {
