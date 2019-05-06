@@ -11,4 +11,11 @@ To add a different scheme there are a few ways
 We will use the first method
 
 ### Select project and in the info tab duplicate the configuration, select the configuration and duplicate. 
+
 Example:
+![Screenshot 2019-05-06 at 7 47 11 PM](https://user-images.githubusercontent.com/12995269/57223307-2d2e4f80-7038-11e9-9840-8b2bae65fa43.png)
+
+
+
+
+![Screenshot 2019-05-06 at 7 50 44 PM](https://user-images.githubusercontent.com/12995269/57223338-459e6a00-7038-11e9-810c-b1ccb5683f20.png)
