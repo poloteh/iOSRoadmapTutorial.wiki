@@ -2,7 +2,7 @@
 ## Use as a guideline for all new project.
 [Localization](https://github.com/poloteh/iOSRoadmapTutorial/wiki/Localize-String-in-a-project)
 
-[Scheme Environmet](https://github.com/poloteh/iOSRoadmapTutorial/wiki/Multiple-scheme-For-different-environment)
+[Scheme Environment](https://github.com/poloteh/iOSRoadmapTutorial/wiki/Multiple-scheme-For-different-environment)
 
 [Color and Font](https://github.com/poloteh/iOSRoadmapTutorial/wiki/Color-and-Font)
 
