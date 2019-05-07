@@ -15,6 +15,9 @@ Add remote config for MOST project (some are not needed)
 
 To support multiple environments, add a folder as a reference with your Gooogle service plist.
 
+![Screenshot 2019-05-07 at 4 42 17 PM](https://user-images.githubusercontent.com/12995269/57286084-23aff080-70e7-11e9-8d1e-e5bda0b9b297.png)
+
+### Example code to add in AppDelegate
 
 ````
 
