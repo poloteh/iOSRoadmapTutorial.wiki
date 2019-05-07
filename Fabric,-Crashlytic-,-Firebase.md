@@ -13,6 +13,9 @@ Import Firebase in cocoapod
 ## Remote Config
 Add remote config for MOST project (some are not needed)
 
+To support multiple environments, add a folder as a reference with your Gooogle service plist.
+
+
 ````
 
 extension AppDelegate {
