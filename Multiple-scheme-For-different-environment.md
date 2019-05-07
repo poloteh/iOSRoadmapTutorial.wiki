@@ -20,3 +20,20 @@ Example:
 ### If the environment is Staging then add STAGING,  this will use as PREPROCESSOR in code
 
 ![Screenshot 2019-05-06 at 7 50 44 PM](https://user-images.githubusercontent.com/12995269/57223338-459e6a00-7038-11e9-810c-b1ccb5683f20.png)
+
+### Product Name and bundle Identifier
+
+In build setting set your product name and bundle Identifier respectively
+
+Example
+
+AppName Dev(D)
+
+****(D) means Debug Mode
+
+AppName Stag
+
+AppName
+
+
+
